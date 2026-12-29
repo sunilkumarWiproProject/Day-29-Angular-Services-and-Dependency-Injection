@@ -10,6 +10,10 @@ Angular 22 app that manages a list of students through a `StudentService`.
 4. **Service methods:** `getStudents()`, `getStudentById()`, `addStudent()`, `updateStudent()`, `deleteStudent()`.
 5. **Dependency injection:** Angular's root injector creates one shared `StudentService` instance and passes it to any component whose constructor asks for it. The component never calls `new StudentService()`.
 
+## Output
+
+![Student app output](screenshots/Screenshot.png)
+
 ## Project structure
 
 ```
